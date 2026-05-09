@@ -5,7 +5,6 @@ frequency sweep in (JSON) → one soil reading out (JSON). Fits a Cole-Cole
 (ZARC) equivalent-circuit model, then maps the parameters to estimated
 Volumetric Water Content (VWC) and bulk capacitance.
 
-No CSV demo data, no plotting, no machine learning.
 
 ---
 
